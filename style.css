@@ -222,3 +222,51 @@ button {
         width: auto;
     }
 }
+#choices {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#choices button {
+    background: #fff8ef;
+    border: 1px solid #654332;
+    color: #493326;
+}
+
+#choices button[aria-pressed="true"] {
+    color: white;
+    background: #654332;
+}
+
+#choices button[aria-pressed="true"]::before {
+    content: "✓ ";
+}
+
+#planner h2, #saved h3 {
+    margin-top: 0;
+}
+
+#list-status, #continue, .error, #result {
+    font-weight: bold;
+}
+
+#saved {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 16px;
+    background: #fff8ef;
+}
+
+.error, #storage-warning {
+    color: #992d22;
+}
+
+[aria-invalid="true"] {
+    border: 2px solid #992d22;
+}
+
+fieldset, legend, input, textarea, select {
+    min-width: 0;
+    max-width: 100%;
+}

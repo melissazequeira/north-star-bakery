@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Plan a bakery pickup | North Star Bakery</title>
   <link rel="stylesheet" href="style.css">
+  <script src="bakery.js" defer></script>
 </head>
 <body>
   <a href="#main">Skip to main content</a>
@@ -34,6 +35,11 @@
       <h2>Send an inquiry or preorder request</h2>
       <p>For a preorder, choose a pickup date during opening hours. The bakery will confirm availability and price before pickup.</p>
 
+      <div id="saved" hidden>
+        <h3>My pickup list</h3>
+        <p id="saved-items"></p>
+        <button type="button" id="copy">Add items to my request</button>
+      </div>
       <form method="post">
         <fieldset>
           <legend>Your contact information</legend>
@@ -65,7 +71,8 @@
           <textarea id="allergies" name="allergy_notes" rows="2"></textarea>
         </fieldset>
 
-        <button type="submit">Send bakery request</button>
+        <button type="submit">Review bakery request</button>
+        <p role="status" id="result"></p>
       </form>
     </section>
   </main>

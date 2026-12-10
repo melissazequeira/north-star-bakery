@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Breads, pastries and cakes | North Star Bakery</title>
   <link rel="stylesheet" href="style.css">
+  <script src="bakery.js" defer></script>
 </head>
 <body>
   <a href="#main">Skip to main content</a>
@@ -23,6 +24,15 @@
 
   <main id="main">
     <h1>Breads, pastries and cakes</h1>
+
+    <section id="planner" hidden>
+      <h2>My pickup list</h2>
+      <p>Choose items to remember on this device. Select an item again to remove it.</p>
+      <div id="choices"></div>
+      <p id="list-status" role="status"></p>
+      <a id="continue" href="contact.html#saved" hidden>Continue to pickup request</a>
+      <p id="storage-warning" role="alert"></p>
+    </section>
 
     <section id="signature">
       <h2>Breads</h2>
